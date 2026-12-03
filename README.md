@@ -80,4 +80,4 @@ option, with its default, is in [`src/configuration/config.py`](src/configuratio
 
 ## License
 
-MIT. Team MarSan: [Ehsan Tavan](https://github.com/Ehsan-Tavan) and [Maryam Najafi](https://github.com/MaryNJ1995).
+MIT. Team MarSan: [Ehsan Tavan](https://github.com/Ehsan-Tavan) and [Maryam Najafi](https://github.com/MaryamNajafiAI).

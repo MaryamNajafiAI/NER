@@ -6,7 +6,7 @@ authors:
     given-names: Ehsan
   - family-names: Najafi
     given-names: Maryam
-repository-code: "https://github.com/MaryNJ1995/NER"
+repository-code: "https://github.com/MaryamNajafiAI/NER"
 license: MIT
 preferred-citation:
   type: conference-paper
