@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "MarSan at SemEval-2022 Task 11: multilingual complex named entity recognition"
+authors:
+  - family-names: Tavan
+    given-names: Ehsan
+  - family-names: Najafi
+    given-names: Maryam
+repository-code: "https://github.com/MaryNJ1995/NER"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "MarSan at SemEval-2022 Task 11: Multilingual Complex Named Entity Recognition Using T5 and Transformer Encoder"
+  authors:
+    - family-names: Tavan
+      given-names: Ehsan
+    - family-names: Najafi
+      given-names: Maryam
+  collection-title: "Proceedings of the 16th International Workshop on Semantic Evaluation (SemEval-2022)"
+  publisher:
+    name: "Association for Computational Linguistics"
+  conference:
+    name: "SemEval-2022"
+    city: Seattle
+    country: US
+  year: 2022
+  start: 1639
+  end: 1647
+  doi: "10.18653/v1/2022.semeval-1.226"
+  url: "https://aclanthology.org/2022.semeval-1.226/"

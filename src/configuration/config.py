@@ -21,8 +21,7 @@ class BaseConfig:
         self.parser.add_argument("--model_name", type=str, default="english")
 
         self.parser.add_argument("--processed_data_dir", type=str,
-                                 default=Path(__file__).parents[2].__str__() + "/data/"
-                                                                               "public_data/")
+                                 default=Path(__file__).parents[2].__str__() + "/data/SemEval/")
 
         self.parser.add_argument("--assets_dir", type=str,
                                  default=Path(__file__).parents[2].__str__() + "/assets/")
@@ -31,12 +30,9 @@ class BaseConfig:
                                  default=Path(__file__).parents[
                                              2].__str__() + "/assets/saved_models/")
 
-        self.parser.add_argument("--language_model_path", type=str,
-                                 default=Path(__file__).parents[4].__str__()
-                                         + "/LanguageModels/t5_en_large")
-        self.parser.add_argument("--language_model_tokenizer_path", type=str,
-                                 default=Path(__file__).parents[4].__str__()
-                                         + "/LanguageModels/t5_en_large")
+        # Hugging Face model id or a local directory
+        self.parser.add_argument("--language_model_path", type=str, default="t5-large")
+        self.parser.add_argument("--language_model_tokenizer_path", type=str, default="t5-large")
 
         self.parser.add_argument("--csv_logger_path", type=str,
                                  default=Path(__file__).parents[2].__str__() + "/assets")

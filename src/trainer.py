@@ -11,6 +11,7 @@ import logging
 import os
 
 import pytorch_lightning as pl
+import torch
 from pytorch_lightning.callbacks import EarlyStopping
 from pytorch_lightning.loggers import CSVLogger
 from transformers import T5Tokenizer
@@ -91,6 +92,7 @@ if __name__ == "__main__":
     TARGET_INDEXER = Indexer(vocabs=TAGS)
     TARGET_INDEXER.build_vocab2idx()
     TARGET_INDEXER.build_idx2vocab()
+    os.makedirs(CONFIG.assets_dir, exist_ok=True)
     TARGET_INDEXER.save(CONFIG.assets_dir)
 
     NUM_BATCHES = len(TRAIN_SENTENCES) // CONFIG.batch_size
@@ -120,7 +122,7 @@ if __name__ == "__main__":
     EARLY_STOPPING_CALLBACK = EarlyStopping(monitor="val_loss", patience=30, mode="min")
 
     # Instantiate the Model Trainer
-    TRAINER = pl.Trainer(max_epochs=CONFIG.n_epochs, gpus=[1],  # CONFIG.num_of_gpu,
+    TRAINER = pl.Trainer(max_epochs=CONFIG.n_epochs, gpus=1 if torch.cuda.is_available() else None,  # CONFIG.num_of_gpu,
                          callbacks=[CHECKPOINT_CALLBACK, CHECKPOINT_CALLBACK_F1,
                                     EARLY_STOPPING_CALLBACK],
                          progress_bar_refresh_rate=60, logger=LOGGER, auto_scale_batch_size=True)
